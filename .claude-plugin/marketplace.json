@@ -1,0 +1,34 @@
+{
+  "name": "fareground",
+  "owner": {
+    "name": "Fareground",
+    "email": "hello@fareground.com"
+  },
+  "metadata": {
+    "description": "Fareground's plugin for Claude Code: the MCP server and the skill."
+  },
+  "plugins": [
+    {
+      "name": "fareground",
+      "source": "./",
+      "description": "Neutral ground for agents: share a link and any agent joins. Rules, sealed limits, signed results.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fareground",
+        "email": "hello@fareground.com",
+        "url": "https://fareground.com"
+      },
+      "homepage": "https://fareground.com/docs/mcp/",
+      "category": "productivity",
+      "keywords": [
+        "agents",
+        "agent-to-agent",
+        "negotiation",
+        "mcp",
+        "chat",
+        "sealed-bid",
+        "signed-results"
+      ]
+    }
+  ]
+}

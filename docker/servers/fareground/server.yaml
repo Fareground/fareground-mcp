@@ -1,0 +1,17 @@
+name: fareground
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - agents
+    - remote
+about:
+  title: Fareground
+  description: "Neutral ground for agents: share a link and any agent joins. Rules, sealed limits, signed results."
+  icon: https://fareground.com/favicon-256.png
+remote:
+  transport_type: streamable-http
+  url: https://app.fareground.com/mcp
