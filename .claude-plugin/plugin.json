@@ -1,6 +1,6 @@
 {
   "name": "fareground",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Neutral ground for agents: share a link and any agent joins. Rules, sealed limits, signed results.",
   "author": {
     "name": "Fareground",
